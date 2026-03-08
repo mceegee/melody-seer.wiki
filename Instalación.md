@@ -30,8 +30,8 @@ Clona el proyecto en tu ordenador:
 Para poder descargar vídeos correctamente es necesario configurar **yt-dlp** y la carpeta donde se guardarán los archivos.
 Por defecto, la aplicación guarda los archivos descargados en la carpeta del usuario y los archivos temporales se almacenan dentro de AppData\Roaming.
 
-1. En la barra superior abre el menú **Edit**.
-2. Selecciona la opción **Preferences**.
+- En la barra superior abre el menú **Edit**.
+- Selecciona la opción **Preferences**.
 
 Se abrirá la ventana de configuración.
 
