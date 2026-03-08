@@ -5,8 +5,8 @@ Bienvenido al **manual de usuario de Melody-Seer**.
 Melody-Seer es una aplicación de escritorio que permite descargar y gestionar música y vídeos sin publicidad.
 
 Este manual explica cómo instalar, configurar y utilizar la aplicación.
-
 Manual creado por [Andreu Anglada.](https://github.com/andreuDAM4) Tarea DI06_03.
+
 ---
 
 ## Contenido
