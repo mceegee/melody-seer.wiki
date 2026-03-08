@@ -7,6 +7,7 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 ## 1. Barra de menú
 
 - **File, Edit, Help**: menú superior clásico con opciones de archivo, edición y ayuda.
+<img width="190" height="126" alt="image" src="https://github.com/user-attachments/assets/e297d59b-568f-446d-9a1a-6c7246f05a4b" />
 
 ---
 
@@ -34,6 +35,7 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
   - **MIME type**: tipo de archivo (video/mp4, audio/mpeg, audio/wave…).
   - **Download date**: fecha de descarga.
 - Scroll para navegar por la lista de archivos si hay muchos.
+<img width="764" height="345" alt="image" src="https://github.com/user-attachments/assets/138385ab-62be-4d33-a3b6-7c4345b3ad95" />
 
 ---
 ## 4. Panel Preferences
