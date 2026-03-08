@@ -12,11 +12,8 @@ Este manual explica cómo instalar, configurar y utilizar la aplicación.
 
 - [Instalación](Instalación)
 - [Descripción de la interfaz](Interfaz)
-- [Gestión de archivos](Gestion-de-archivos)
-- [Descarga de vídeos](Descargas)
-- [Preferencias](Preferencias)
 - [Solución de problemas](Solución-de-problemas)
-
+- [Resources](Resources)
 ---
 
 ## Vista general de la aplicación
