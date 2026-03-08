@@ -1,4 +1,4 @@
-# 02. Descripción de la Interfaz – Melody-Seer
+# Descripción de la Interfaz – Melody-Seer
 
 La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias secciones que permiten descargar, gestionar y visualizar música y vídeos.
 
