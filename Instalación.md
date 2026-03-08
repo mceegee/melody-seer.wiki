@@ -10,7 +10,7 @@
   - Usuario de ejemplo: `a@b.c`  
   - Contraseña de ejemplo: `string`  
 - Sistema operativo compatible: Windows, macOS o Linux.
-- * **yt-dlp**: [Puedes descargarlo desde aquí.](https://github.com/yt-dlp/yt-dlp)
+- **yt-dlp**: [Puedes descargarlo desde aquí.](https://github.com/yt-dlp/yt-dlp)
 ## Acceso a la aplicación
 
 ### 1. Clonar el repositorio
