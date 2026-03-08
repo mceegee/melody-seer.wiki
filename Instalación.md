@@ -18,7 +18,17 @@
 Clona el proyecto en tu ordenador:
 - git clone https://github.com/mceegee/melody-seer
 
+![2026-03-0817-11-24-ezgif com-crop](https://github.com/user-attachments/assets/f436973d-a345-4ff6-9318-e5c9858a2498)
+
 ### 2. Ejecuta la app
+1. Abre **Apache NetBeans**.
+2. En el menú superior selecciona **File → Open Project**.
+3. Busca la carpeta del proyecto que has clonado o descomprimido.
+4. Selecciona el proyecto **melody-seer** y pulsa **Open Project**.
+5. Una vez cargado el proyecto, pulsa el botón **Run (▶)** en la barra superior o presiona **F6** para ejecutar la aplicación.
+
+![2026-03-0817-19-11-ezgif com-crop](https://github.com/user-attachments/assets/e400ce07-a0f1-4270-895c-beecabf1c818)
+
 ### 3. Inicia sesión con la cuenta
 - Escribe tu correo en el campo **Username**.
 
