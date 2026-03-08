@@ -10,6 +10,6 @@ Este apartado detalla las referencias y recursos utilizados para la elaboración
 ## 2. Herramientas de Inteligencia Artificial
 * **ChatGPT (OpenAI):** Se ha utilizado esta herramienta para la asistencia en la estructuración de este documento Markdown y la optimización de la redacción. De acuerdo con las instrucciones de la tarea, se cita explícitamente su uso para garantizar la transparencia y la integridad académica.
 
-## 4. Recursos Multimedia
+## 3. Recursos Multimedia
 * **Capturas y Animaciones:** Los recursos visuales incluidos para mejorar la experiencia de usuario (UX) han sido generados mediante herramientas de captura de pantalla e imágenes, siguiendo los criterios de calificación de la tarea. (Greenshot y OBS).
 * **Creación de Gifs:** Para los reportes se ha utilizado la web https://www.img2go.com/ que convierte un video en un Gif.
