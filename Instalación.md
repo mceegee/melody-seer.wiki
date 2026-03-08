@@ -6,6 +6,10 @@
 - Tener yt-dlp disponible en el sistema (Preferiblemente tenerlo en la carpeta del usuario)
 - Conexión a internet para la nube y descargas
 - Cuenta para acceder a los recursos de la nube
+- **Credenciales de prueba:**  
+  - Usuario de ejemplo: `a@b.c`  
+  - Contraseña de ejemplo: `string`  
+- Sistema operativo compatible: Windows, macOS o Linux.
 
 ## Acceso a la aplicación
 
