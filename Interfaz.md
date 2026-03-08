@@ -19,6 +19,8 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 - **Download**: botón grande para iniciar la descarga del archivo.
 - **Progress**: barra que muestra el avance de la descarga.
 
+<img width="779" height="786" alt="image" src="https://github.com/user-attachments/assets/09e719c1-5d80-405f-82c9-f0ec298cc432" />
+
 ---
 
 ## 3. Panel de archivos (Files)
@@ -39,6 +41,7 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 - Permite seleccionar la ruta donde se encuentra el archivo yt-dlp.exe, necesario para la descarga de videos de YouTube.
 - Permite elegir la carpeta de destino donde se guardarán los archivos descargados.
 - Configurar la velocidad máxima de descarga.
+<img width="774" height="779" alt="image" src="https://github.com/user-attachments/assets/01bf6e79-03b7-461b-bc49-876b959e875e" />
 
 
 ---
@@ -57,5 +60,3 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 - Las acciones principales (**Descargar, Subir, Borrar**) están **debajo de la tabla**, accesibles y claras.
 - La barra de progreso y los mensajes de estado ayudan al usuario a entender qué ocurre en cada momento.
 - Mensaje informativo sobre si la descarga se ha realizado correctamente o si ha habido algún problema.
----
-<img width="779" height="786" alt="image" src="https://github.com/user-attachments/assets/09e719c1-5d80-405f-82c9-f0ec298cc432" />
