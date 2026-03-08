@@ -38,17 +38,8 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 <img width="764" height="345" alt="image" src="https://github.com/user-attachments/assets/138385ab-62be-4d33-a3b6-7c4345b3ad95" />
 
 ---
-## 4. Panel Preferences
 
-- Permite seleccionar la ruta donde se encuentra el archivo yt-dlp.exe, necesario para la descarga de videos de YouTube.
-- Permite elegir la carpeta de destino donde se guardarán los archivos descargados.
-- Configurar la velocidad máxima de descarga.
-<img width="774" height="779" alt="image" src="https://github.com/user-attachments/assets/01bf6e79-03b7-461b-bc49-876b959e875e" />
-
----
-
-
-## 5. Botones de acción
+## 4. Botones de acción
 
 - **Local, Network, Both**: iconos que permiten filtrar archivos según origen.
 - **Delete selected item**: eliminar el archivo seleccionado.
@@ -57,13 +48,13 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 
 ---
 
-## 6. Botón Help/About
+## 5. Botón Help/About
 - Nombre del autor.
 - Versión actual de la aplicación.
 
 ---
 
-## 7. Observaciones de usabilidad
+## 6. Observaciones de usabilidad
 
 - Los iconos y colores permiten diferenciar rápidamente el estado y origen de los archivos.
 - Las acciones principales (**Descargar, Subir, Borrar**) están **debajo de la tabla**, accesibles y claras.
