@@ -39,7 +39,7 @@ Por defecto, la aplicación utilizará el archivo yt-dlp.exe que se encuentre en
 
 Se abrirá la ventana de configuración.
 
-<img src="https://github.com/user-attachments/assets/01bf6e79-03b7-461b-bc49-876b959e875e" width="600">
+![ezgif com-animated-gif-maker](https://github.com/user-attachments/assets/464cf15a-e67f-446a-a972-0bdedca076d9)
 
 ### Opciones disponibles
 
