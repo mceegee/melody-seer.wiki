@@ -24,3 +24,31 @@ Clona el proyecto en tu ordenador:
 
 - Pulsa el botón Log In.
 <img width="783" height="788" alt="image" src="https://github.com/user-attachments/assets/a842c9c6-49d5-4cbf-91cf-7aab1939ed86" />
+
+## 4. Configurar carpetas y yt-dlp
+
+Para poder descargar vídeos correctamente es necesario configurar **yt-dlp** y la carpeta donde se guardarán los archivos.
+Por defecto, la aplicación guarda los archivos descargados en la carpeta del usuario y los archivos temporales se almacenan dentro de AppData\Roaming.
+
+1. En la barra superior abre el menú **Edit**.
+2. Selecciona la opción **Preferences**.
+
+Se abrirá la ventana de configuración.
+
+<img src="https://github.com/user-attachments/assets/01bf6e79-03b7-461b-bc49-876b959e875e" width="600">
+
+### Opciones disponibles
+
+- **Select yt-dlp path**  
+  Permite seleccionar la ruta donde se encuentra el archivo **yt-dlp.exe**, que es la herramienta utilizada por la aplicación para descargar vídeos desde YouTube.
+
+- **Path to store temporary files**  
+  Permite elegir la carpeta donde se guardarán los archivos temporales durante el proceso de descarga.
+
+- **Limit download to**  
+  Permite configurar la **velocidad máxima de descarga**.  
+  Si se selecciona **Don't limit**, la descarga utilizará toda la velocidad disponible de la conexión.
+
+Después de configurar estas opciones, la aplicación estará lista para descargar vídeos y audio.
+
+---
