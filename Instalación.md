@@ -27,7 +27,8 @@ Clona el proyecto en tu ordenador:
 - Si quieres mantener la sesión iniciada, marca la casilla **Remember username and password**.
 
 - Pulsa el botón **Log In**.
-<img width="783" height="788" alt="image" src="https://github.com/user-attachments/assets/a842c9c6-49d5-4cbf-91cf-7aab1939ed86" />
+
+![2026-03-0816-48-49-ezgif com-crop](https://github.com/user-attachments/assets/95ced81e-c555-438b-a5f0-01243ba1a3d0)
 
 ### 4. Configurar carpetas y yt-dlp
 
