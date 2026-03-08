@@ -12,8 +12,7 @@
 ### 1. Clonar el repositorio
 
 Clona el proyecto en tu ordenador:
-git clone https://github.com/usuario/melody-seer.git
-cd melody-seer
+- git clone https://github.com/usuario/melody-seer.git
 
 ### 2. Ejecuta la app
 ### 3. Inicia sesión con la cuenta
