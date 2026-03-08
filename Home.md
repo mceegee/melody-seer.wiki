@@ -13,7 +13,7 @@ Este manual explica cómo instalar, configurar y utilizar la aplicación.
 - [Instalación](Instalación)
 - [Descripción de la interfaz](Interfaz)
 - [Solución de problemas](Solución-de-problemas)
-- [Resources](Resources)
+- [Recursos Necesarios](Resources)
 ---
 
 ## Vista general de la aplicación
