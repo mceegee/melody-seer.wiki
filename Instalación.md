@@ -3,7 +3,7 @@
 ## Requisitos
 
 - Tener instalado Java (JRE)
-- Tener yt-dlp disponible en el sistema (Preferiblemente tenerlo en la carpeta del usuario).[Puedes descargarlo desde aquí.](https://github.com/yt-dlp/yt-dlp)
+- Tener yt-dlp disponible en el sistema (Preferiblemente tenerlo en la carpeta del usuario). [Puedes descargarlo desde aquí.](https://github.com/yt-dlp/yt-dlp)
 - Conexión a internet para la nube y descargas
 - Cuenta para acceder a los recursos de la nube
 - **Credenciales de prueba:**  
