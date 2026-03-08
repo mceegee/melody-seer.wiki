@@ -1,9 +1,5 @@
 # Descripción de la Interfaz – Melody-Seer
 
-La aplicación **Melody-Seer** tiene una interfaz clara y organizada, diseñada para facilitar la gestión y descarga de música y vídeos. A continuación se describen los paneles y componentes principales:
-
-# Descripción de la Interfaz – Melody-Seer
-
 La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias secciones que permiten descargar, gestionar y visualizar música y vídeos.
 
 ---
@@ -38,8 +34,15 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 - Scroll para navegar por la lista de archivos si hay muchos.
 
 ---
+## 4. Panel Preferences
 
-## 4. Botones de acción
+- Permite seleccionar la ruta donde se encuentra el archivo yt-dlp.exe, necesario para la descarga de videos de YouTube.
+- Permite elegir la carpeta de destino donde se guardarán los archivos descargados.
+- Configurar la velocidad máxima de descarga.
+
+
+---
+## 5. Botones de acción
 
 - **Local, Network, Both**: iconos que permiten filtrar archivos según origen.
 - **Delete selected item**: eliminar el archivo seleccionado.
@@ -48,7 +51,7 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 
 ---
 
-## 5. Observaciones de usabilidad
+## 6. Observaciones de usabilidad
 
 - Los iconos y colores permiten diferenciar rápidamente el estado y origen de los archivos.
 - Las acciones principales (**Descargar, Subir, Borrar**) están **debajo de la tabla**, accesibles y claras.
