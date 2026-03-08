@@ -16,13 +16,13 @@ Clona el proyecto en tu ordenador:
 
 ### 2. Ejecuta la app
 ### 3. Inicia sesión con la cuenta
-- Escribe tu correo en el campo Username.
+- Escribe tu correo en el campo **Username**.
 
-- Escribe tu contraseña en el campo Password.
+- Escribe tu contraseña en el campo **Password**.
 
-- Si quieres mantener la sesión iniciada, marca la casilla Remember username and password.
+- Si quieres mantener la sesión iniciada, marca la casilla **Remember username and password**.
 
-- Pulsa el botón Log In.
+- Pulsa el botón **Log In**.
 <img width="783" height="788" alt="image" src="https://github.com/user-attachments/assets/a842c9c6-49d5-4cbf-91cf-7aab1939ed86" />
 
 ### 4. Configurar carpetas y yt-dlp
