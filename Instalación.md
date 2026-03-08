@@ -28,7 +28,7 @@ Clona el proyecto en tu ordenador:
 ## 4. Configurar carpetas y yt-dlp
 
 Para poder descargar vídeos correctamente es necesario configurar **yt-dlp** y la carpeta donde se guardarán los archivos.
-Por defecto, la aplicación guarda los archivos descargados en la carpeta del usuario y los archivos temporales se almacenan dentro de AppData\Roaming.
+Por defecto, la aplicación utilizará el archivo yt-dlp.exe que se encuentre en la carpeta del usuario y guardará los archivos temporales dentro de AppData\Roaming.
 
 - En la barra superior abre el menú **Edit**.
 - Selecciona la opción **Preferences**.
