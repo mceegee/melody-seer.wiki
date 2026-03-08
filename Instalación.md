@@ -3,14 +3,14 @@
 ## Requisitos
 
 - Tener instalado Java (JRE)
-- Tener yt-dlp disponible en el sistema (Preferiblemente tenerlo en la carpeta del usuario)
+- Tener yt-dlp disponible en el sistema (Preferiblemente tenerlo en la carpeta del usuario).[Puedes descargarlo desde aquí.](https://github.com/yt-dlp/yt-dlp)
 - Conexión a internet para la nube y descargas
 - Cuenta para acceder a los recursos de la nube
 - **Credenciales de prueba:**  
   - Usuario de ejemplo: `a@b.c`  
   - Contraseña de ejemplo: `string`  
 - Sistema operativo compatible: Windows, macOS o Linux.
-- **yt-dlp**: [Puedes descargarlo desde aquí.](https://github.com/yt-dlp/yt-dlp)
+
 ## Acceso a la aplicación
 
 ### 1. Clonar el repositorio
