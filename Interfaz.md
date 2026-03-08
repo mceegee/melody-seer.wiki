@@ -56,7 +56,7 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 ---
 
 ## 6. Botón Help/About
-- Nombre del autor o desarrollador.
+- Nombre del autor.
 - Versión actual de la aplicación.
 
 ---
