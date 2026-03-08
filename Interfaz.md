@@ -43,8 +43,9 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 - Configurar la velocidad máxima de descarga.
 <img width="774" height="779" alt="image" src="https://github.com/user-attachments/assets/01bf6e79-03b7-461b-bc49-876b959e875e" />
 
-
 ---
+
+
 ## 5. Botones de acción
 
 - **Local, Network, Both**: iconos que permiten filtrar archivos según origen.
@@ -54,7 +55,13 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 
 ---
 
-## 6. Observaciones de usabilidad
+## 6. Botón Help/About
+- Nombre del autor o desarrollador.
+- Versión actual de la aplicación.
+
+---
+
+## 7. Observaciones de usabilidad
 
 - Los iconos y colores permiten diferenciar rápidamente el estado y origen de los archivos.
 - Las acciones principales (**Descargar, Subir, Borrar**) están **debajo de la tabla**, accesibles y claras.
