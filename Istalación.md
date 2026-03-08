@@ -3,7 +3,7 @@
 ## Requisitos
 
 - Tener instalado Java (JRE)
-- Tener yt-dlp disponible en el sistema (Preferiblemente en la carpeta tenerlo en la carpeta del usuario)
+- Tener yt-dlp disponible en el sistema (Preferiblemente tenerlo en la carpeta del usuario)
 - Conexión a internet para la nube y descargas
 - Cuenta para acceder a los recursos de la nube
 
