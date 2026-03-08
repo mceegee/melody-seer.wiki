@@ -25,7 +25,7 @@ Clona el proyecto en tu ordenador:
 - Pulsa el botón Log In.
 <img width="783" height="788" alt="image" src="https://github.com/user-attachments/assets/a842c9c6-49d5-4cbf-91cf-7aab1939ed86" />
 
-## 4. Configurar carpetas y yt-dlp
+### 4. Configurar carpetas y yt-dlp
 
 Para poder descargar vídeos correctamente es necesario configurar **yt-dlp** y la carpeta donde se guardarán los archivos.
 Por defecto, la aplicación utilizará el archivo yt-dlp.exe que se encuentre en la carpeta del usuario y guardará los archivos temporales dentro de AppData\Roaming.
