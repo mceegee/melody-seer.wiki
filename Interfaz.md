@@ -7,7 +7,12 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 ## 1. Barra de menú
 
 - **File, Edit, Help**: menú superior clásico con opciones de archivo, edición y ayuda.
-<img width="190" height="126" alt="image" src="https://github.com/user-attachments/assets/e297d59b-568f-446d-9a1a-6c7246f05a4b" />
+    - **Log out**: Cierra la sesión y vuelve a la ventana de inicio de sesión.
+    - **Exit**: Cierra completamente la aplicación.
+    - **Preferences**: Accede al panel de preferencias de la aplicación.
+    - **About**: Muestra información sobre el creador de la aplicación.
+
+![2026-03-0816-20-09-ezgif com-crop](https://github.com/user-attachments/assets/8e72774f-e900-4390-86bb-0853cb241fa5)
 
 ---
 
@@ -20,7 +25,8 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
 - **Download**: botón grande para iniciar la descarga del archivo.
 - **Progress**: barra que muestra el avance de la descarga.
 
-<img width="779" height="786" alt="image" src="https://github.com/user-attachments/assets/09e719c1-5d80-405f-82c9-f0ec298cc432" />
+![2026-03-0816-11-11-ezgif com-crop](https://github.com/user-attachments/assets/6d295696-c8bc-4d7d-9c41-4639513bcd6a)
+
 
 ---
 
@@ -35,7 +41,8 @@ La aplicación **Melody-Seer** tiene una interfaz clara y funcional, con varias 
   - **MIME type**: tipo de archivo (video/mp4, audio/mpeg, audio/wave…).
   - **Download date**: fecha de descarga.
 - Scroll para navegar por la lista de archivos si hay muchos.
-<img width="764" height="345" alt="image" src="https://github.com/user-attachments/assets/138385ab-62be-4d33-a3b6-7c4345b3ad95" />
+
+![2026-03-0816-11-49-ezgif com-crop](https://github.com/user-attachments/assets/ac6d2879-3d56-48f6-b12f-14da48e3c93c)
 
 ---
 
